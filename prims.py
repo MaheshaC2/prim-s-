@@ -1,6 +1,5 @@
 #include <stdio.h>
 #define INF 999
-
 int main() {
     int n, i, j, k, a, b, u, v, ne = 1;
     int min, mincost = 0, cost[10][10], parent[10];
